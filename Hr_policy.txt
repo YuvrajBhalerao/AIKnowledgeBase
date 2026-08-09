@@ -1,0 +1,68 @@
+HUMAN RESOURCES POLICY DOCUMENT
+Company: Acme Corp
+Version: 2024.1
+
+=== 1. LEAVE POLICY ===
+
+1.1 Annual Leave
+All full-time employees are entitled to 20 days of paid annual leave per calendar year. Leave must be applied for at least 5 working days in advance and is subject to manager approval. Unused leave up to 10 days may be carried forward to the next year.
+
+1.2 Sick Leave
+Employees are entitled to 12 days of paid sick leave per year. A medical certificate is required for absences exceeding 2 consecutive days. Sick leave cannot be carried forward.
+
+1.3 Maternity Leave
+Female employees are entitled to 26 weeks of paid maternity leave. The leave can commence 8 weeks before the expected date of delivery. An extension of 4 weeks unpaid leave may be granted on medical grounds.
+
+1.4 Paternity Leave
+Male employees are entitled to 5 days of paid paternity leave within 30 days of the child's birth. This leave must be applied for at least 2 weeks in advance.
+
+1.5 Bereavement Leave
+Employees are entitled to 3 days of paid bereavement leave in the event of the death of an immediate family member (spouse, child, parent, sibling).
+
+=== 2. CODE OF CONDUCT ===
+
+2.1 Professional Behaviour
+All employees are expected to maintain a high standard of professional behaviour at all times. This includes treating colleagues, clients, and vendors with respect and dignity.
+
+2.2 Anti-Harassment Policy
+Acme Corp has a zero-tolerance policy for harassment of any kind, including sexual harassment, bullying, and discrimination based on race, gender, religion, age, or disability. Violations will result in immediate disciplinary action up to and including termination.
+
+2.3 Confidentiality
+Employees must not disclose confidential company information, trade secrets, or client data to any unauthorised party during or after employment.
+
+=== 3. REMOTE WORK POLICY ===
+
+3.1 Eligibility
+Employees who have completed at least 6 months of service and whose role is deemed suitable for remote work by their manager are eligible to work remotely up to 3 days per week.
+
+3.2 Equipment
+The company will provide a laptop and necessary software. Employees are responsible for maintaining a secure and productive home workspace. Internet costs are not reimbursed.
+
+3.3 Availability
+Remote employees must be available during core hours of 10:00 AM to 4:00 PM in their local time zone and must attend all scheduled meetings via video call.
+
+=== 4. PERFORMANCE REVIEW ===
+
+4.1 Review Cycle
+Performance reviews are conducted twice a year: in June and December. Each review includes a self-assessment, manager assessment, and a one-on-one discussion.
+
+4.2 Performance Improvement Plan (PIP)
+Employees who receive a below-expectations rating in two consecutive reviews will be placed on a Performance Improvement Plan (PIP) lasting 90 days. Failure to meet PIP goals may result in termination.
+
+=== 5. COMPENSATION AND BENEFITS ===
+
+5.1 Salary Review
+Salaries are reviewed annually in January. Merit increases are based on performance ratings and market benchmarks.
+
+5.2 Health Insurance
+The company provides group health insurance covering the employee and up to 2 dependents. The premium is fully covered by the company.
+
+5.3 Provident Fund
+The company contributes 12% of the employee's basic salary to the Provident Fund in accordance with applicable law.
+
+5.4 Bonuses
+An annual performance bonus of up to 15% of annual salary may be awarded based on individual and company performance.
+
+=== 6. GRIEVANCE POLICY ===
+
+Employees who have a workplace grievance should first attempt to resolve it informally with their manager. If unresolved, a formal grievance can be submitted to HR in writing. HR will investigate and respond within 15 working days.
